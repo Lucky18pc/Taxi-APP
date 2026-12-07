@@ -1351,6 +1351,7 @@ function writeSitemap(all) {
     ["/impressum.html", "yearly", "0.3"],
     ["/datenschutz.html", "yearly", "0.3"],
     ["/agb.html", "yearly", "0.3"],
+    ["/verkauf.html", "weekly", "0.8"],
   ];
 
   const urls = [

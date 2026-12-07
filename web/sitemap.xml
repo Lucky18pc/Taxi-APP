@@ -49,6 +49,12 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://luckystaxiapp.de/verkauf.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://luckystaxiapp.de/staedte/deutschland.html</loc>
     <lastmod>2026-11-03</lastmod>
     <changefreq>monthly</changefreq>
