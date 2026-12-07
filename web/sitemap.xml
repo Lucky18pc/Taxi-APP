@@ -55,6 +55,30 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://luckystaxiapp.de/verkauf-it.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://luckystaxiapp.de/verkauf-fr.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://luckystaxiapp.de/verkauf-nl.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://luckystaxiapp.de/verkauf-mc.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://luckystaxiapp.de/staedte/deutschland.html</loc>
     <lastmod>2026-11-03</lastmod>
     <changefreq>monthly</changefreq>

@@ -955,6 +955,32 @@ function countryCityTitle(loc, all) {
   return ordered.join(", ");
 }
 
+function saleBanner(loc) {
+  const banners = {
+    italien:
+      'Due app finite in vendita. Software taxi 45.000 €, software negozio 30.000 €. Solo le app e il codice. <a class="btn" href="../verkauf-it.html">Offerta in italiano</a>',
+    frankreich:
+      'Deux applications à vendre. Logiciel taxi 45&nbsp;000&nbsp;€, logiciel boutique 30&nbsp;000&nbsp;€. <a class="btn" href="../verkauf-fr.html">Offre en français</a>',
+    belgien:
+      'Deux applications à vendre / twee apps te koop. <a class="btn" href="../verkauf-fr.html">Français</a> <a class="btn secondary" href="../verkauf-nl.html">Nederlands</a>',
+    luxemburg:
+      'Deux applications à vendre au Luxembourg. <a class="btn" href="../verkauf-fr.html">Français</a> <a class="btn secondary" href="../verkauf.html">Deutsch</a>',
+    niederlande:
+      'Twee apps te koop. Taxisoftware 45.000 €, winkelsoftware 30.000 €. <a class="btn" href="../verkauf-nl.html">Aanbod in het Nederlands</a>',
+    oesterreich:
+      'Zwei fertige Apps zu verkaufen, für Österreich. <a class="btn" href="../verkauf.html">Angebot auf Deutsch</a>',
+    schweiz:
+      'Zwei fertige Apps zu verkaufen, für die Schweiz. <a class="btn" href="../verkauf.html">Deutsch</a> <a class="btn secondary" href="../verkauf-fr.html">Français</a> <a class="btn secondary" href="../verkauf-it.html">Italiano</a>',
+  };
+  const html = banners[loc.slug];
+  if (!html) return "";
+  return `    <section class="city-faq" id="apps-verkauf">
+      <h2>Apps zu verkaufen</h2>
+      <p>${html}</p>
+    </section>
+`;
+}
+
 function renderPage(loc, all) {
   const url = `${BASE}/staedte/${loc.slug}.html`;
   const special = SPECIAL[loc.slug] || {};
@@ -1177,6 +1203,7 @@ function renderPage(loc, all) {
   </header>
 
   <main class="wrap city-main">
+${saleBanner(loc)}
     <section class="city-faq" id="produkte" aria-labelledby="cg-products-title">
       <h2 id="cg-products-title">Fertige Produkte von Code &amp; Grow</h2>
       <p>Schon fertig und live — von hier aus erreichbar. Code &amp; Grow (Speyer) bietet Software zum Mieten:</p>
@@ -1352,6 +1379,10 @@ function writeSitemap(all) {
     ["/datenschutz.html", "yearly", "0.3"],
     ["/agb.html", "yearly", "0.3"],
     ["/verkauf.html", "weekly", "0.8"],
+    ["/verkauf-it.html", "weekly", "0.8"],
+    ["/verkauf-fr.html", "weekly", "0.8"],
+    ["/verkauf-nl.html", "weekly", "0.8"],
+    ["/verkauf-mc.html", "weekly", "0.8"],
   ];
 
   const urls = [
